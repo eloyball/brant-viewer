@@ -40,6 +40,6 @@ A simple web utility for viewing up to four websites simultaneously in a customi
 ### Clone and Install Dependencies
 
 ```sh
-git clone [https://github.com/](https://github.com/)<Your-Username>/<Your-Repository-Name>.git
-cd <Your-Repository-Name>
+git clone [https://github.com/](https://github.com/)eloyball/brant-viewer.git
+cd brant-viewer
 npm install
